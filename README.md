@@ -24,10 +24,10 @@ End-to-end data analytics project using PostgreSQL and Power BI to analyze SaaS 
 ## Dashboard Preview
 
 ### Overview
-![Overview](images/overview.png)
+![Overview](https://github.com/Gaurangi-Tyagi/saas-analytics-dashboard/blob/main/images/Overview.png)
 
 ### Cohort Analysis
-![Cohort](images/cohort.png)
+![Cohort](https://github.com/Gaurangi-Tyagi/saas-analytics-dashboard/blob/main/images/Cohort.png)
 
 ## Key Insights
 - Revenue shows steady growth over time
